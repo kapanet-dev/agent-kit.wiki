@@ -5,7 +5,7 @@
 새 컴퓨터에 Claude Code, Codex, opencode 등의 작업 환경을 준비할 때 사용합니다.
 
 1. [설치 안내](https://github.com/kapanet-dev/agent-kit#readme)에서 운영체제와 사용할 에이전트에 맞는 절차를 확인하세요.
-2. 감정평가 자료 검색을 연결하려면 [KAPA MCP 설치 안내](https://kapanet-dev.github.io/kapa_mcp/)를 참고하세요.
+2. 감정평가 자료 검색을 연결하려면 [KAPA-DEV MCP 설치 안내](https://kapanet-dev.github.io/kapa_mcp/)를 참고하세요.
 
 ### 설치에 문제가 있다면
 
